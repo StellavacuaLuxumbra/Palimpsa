@@ -11,7 +11,7 @@ static SPACE_TABLE: [char; 32] = [
 static SPACE_MULTIPLIER: u32 = 152851529;
 static SPACE_SHIFT: u32 = 27;
 #[inline(always)]
-fn is_matched_char(c: char) -> bool {
+fn is_matched_space(c: char) -> bool {
     let idx = (SPACE_MULTIPLIER.wrapping_mul(c as u32) >> SPACE_SHIFT) as usize;
     SPACE_TABLE[idx] == c
 }

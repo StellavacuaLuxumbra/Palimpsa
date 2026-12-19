@@ -1,3 +1,2 @@
-fn main() {
-
-}
+mod scratch_object;
+fn main() {}
